@@ -1,0 +1,971 @@
+
+Selection Statements----
+
+Program 1: If Statement Example
+
+Pseudo Code:
+
+DECLARE number AS INTEGER
+READ number
+IF number > 0 THEN
+    PRINT "Positive Number"
+
+Java Code:
+
+import java.util.Scanner;
+public class IfExample {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int number = sc.nextInt();
+        if(number > 0)
+            System.out.println("Positive Number");
+    }
+}
+
+
+---
+
+Program 2: If-Else Example
+
+Pseudo Code:
+
+DECLARE number AS INTEGER
+READ number
+IF number % 2 = 0 THEN
+    PRINT "Even"
+ELSE
+    PRINT "Odd"
+
+Java Code:
+
+import java.util.Scanner;
+public class IfElseExample {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int number = sc.nextInt();
+        if(number % 2 == 0)
+            System.out.println("Even");
+        else
+            System.out.println("Odd");
+    }
+}
+
+
+---
+
+Program 3: Nested If Example
+
+Pseudo Code:
+
+DECLARE marks AS INTEGER
+READ marks
+IF marks >= 90 THEN
+    PRINT "Grade A"
+ELSE IF marks >= 75 THEN
+    PRINT "Grade B"
+ELSE
+    PRINT "Grade C"
+
+Java Code:
+
+import java.util.Scanner;
+public class NestedIfExample {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int marks = sc.nextInt();
+        if(marks >= 90) System.out.println("Grade A");
+        else if(marks >= 75) System.out.println("Grade B");
+        else System.out.println("Grade C");
+    }
+}
+
+
+---
+
+Program 4: Switch Case Example
+
+Pseudo Code:
+
+DECLARE day AS INTEGER
+READ day
+SWITCH day
+    CASE 1: PRINT "Monday"
+    CASE 2: PRINT "Tuesday"
+    DEFAULT: PRINT "Other Day"
+
+Java Code:
+
+import java.util.Scanner;
+public class SwitchExample {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int day = sc.nextInt();
+        switch(day) {
+            case 1: System.out.println("Monday"); break;
+            case 2: System.out.println("Tuesday"); break;
+            default: System.out.println("Other Day");
+        }
+    }
+}
+
+
+---
+
+Program 5: Ternary Operator Example
+
+Pseudo Code:
+
+DECLARE a, b AS INTEGER
+READ a, b
+max = (a > b) ? a : b
+PRINT max
+
+Java Code:
+
+import java.util.Scanner;
+public class TernaryExample {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        int max = (a > b) ? a : b;
+        System.out.println(max);
+    }
+}
+
+
+---
+
+Loop Statements 
+
+Program 1: For Loop Example
+
+Pseudo Code:
+
+FOR i = 1 TO 5
+    PRINT i
+END FOR
+
+Java Code:
+
+public class ForLoopExample {
+    public static void main(String[] args) {
+        for(int i=1; i<=5; i++) {
+            System.out.println(i);
+        }
+    }
+}
+
+
+---
+
+Program 2: While Loop Example
+
+Pseudo Code:
+
+declare n = 5
+WHILE n > 0
+    PRINT n
+    n = n - 1
+END WHILE
+
+Java Code:
+
+public class WhileLoopExample {
+    public static void main(String[] args) {
+        int n = 5;
+        while(n > 0) {
+            System.out.println(n);
+            n--;
+        }
+    }
+}
+
+
+---
+
+Program 3: Do-While Loop Example
+
+Pseudo Code:
+
+declare n = 1
+DO
+    PRINT n
+    n = n + 1
+WHILE n <= 5
+
+Java Code:
+
+public class DoWhileExample {
+    public static void main(String[] args) {
+        int n = 1;
+        do {
+            System.out.println(n);
+            n++;
+        } while(n <= 5);
+    }
+}
+
+
+---
+
+Program 4: Nested Loops Example
+
+Pseudo Code:
+
+FOR i = 1 TO 3
+    FOR j = 1 TO 2
+        PRINT i, j
+
+Java Code:
+
+public class NestedLoopsExample {
+    public static void main(String[] args) {
+        for(int i=1; i<=3; i++) {
+            for(int j=1; j<=2; j++) {
+                System.out.println(i + "," + j);
+            }
+        }
+    }
+}
+
+
+---
+
+Program 5: Sum Using Loop
+
+Pseudo Code:
+
+declare sum = 0
+FOR i = 1 TO 10
+    sum = sum + i
+END FOR
+PRINT sum
+
+Java Code:
+
+public class SumLoopExample {
+    public static void main(String[] args) {
+        int sum = 0;
+        for(int i=1; i<=10; i++) {
+            sum += i;
+        }
+        System.out.println(sum);
+    }
+}
+
+
+---
+
+Jump Statements 
+
+Program 1: Break in Loop
+
+Pseudo Code:
+
+FOR i = 1 TO 10
+    IF i == 5 THEN BREAK
+    PRINT i
+END FOR
+
+Java Code:
+
+public class BreakExample {
+    public static void main(String[] args) {
+        for(int i=1; i<=10; i++) {
+            if(i == 5) break;
+            System.out.println(i);
+        }
+    }
+}
+
+
+---
+
+Program 2: Continue in Loop
+
+Pseudo Code:
+
+FOR i = 1 TO 5
+    IF i == 3 THEN CONTINUE
+    PRINT i
+END FOR
+
+Java Code:
+
+public class ContinueExample {
+    public static void main(String[] args) {
+        for(int i=1; i<=5; i++) {
+            if(i == 3) continue;
+            System.out.println(i);
+        }
+    }
+}
+
+
+---
+
+Program 3: Return Statement
+
+Pseudo Code:
+
+FUNCTION square(n)
+    RETURN n * n
+PRINT square(5)
+
+Java Code:
+
+public class ReturnExample {
+    public static int square(int n) {
+        return n * n;
+    }
+    public static void main(String[] args) {
+        System.out.println(square(5));
+    }
+}
+
+
+---
+
+Program 4: Exit Loop Early
+
+Pseudo Code:
+
+FOR i = 1 TO 10
+    PRINT i
+    IF i == 7 THEN EXIT LOOP
+END FOR
+
+Java Code:
+
+public class ExitLoopExample {
+    public static void main(String[] args) {
+        for(int i=1; i<=10; i++) {
+            System.out.println(i);
+            if(i == 7) break;
+        }
+    }
+}
+
+
+---
+
+Program 5: Using Labeled Break
+
+Pseudo Code:
+
+DECLARE i, j AS INTEGER
+OUTER LOOP i = 1 TO 3
+    INNER LOOP j = 1 TO 3
+        IF i*j > 2 THEN BREAK OUTER LOOP
+        PRINT i, j
+
+Java Code:
+
+public class LabeledBreakExample {
+    public static void main(String[] args) {
+        outer: for(int i=1; i<=3; i++) {
+            for(int j=1; j<=3; j++) {
+                if(i*j > 2) break outer;
+                System.out.println(i + "," + j);
+            }
+        }
+    }
+}
+
+
+
+
+
+ ######
+then start next another questions  of Pseudo Code:------
+
+
+
+
+Program 1: Sum of Two Numbers
+
+Pseudo Code:
+
+DECLARE num1, num2, sum AS INTEGER
+READ num1, num2
+sum = num1 + num2
+PRINT "Sum = ", sum
+
+Java Code:
+
+import java.util.Scanner;
+public class Sum {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int num1 = sc.nextInt();
+        int num2 = sc.nextInt();
+        int sum = num1 + num2;
+        System.out.println("Sum = " + sum);
+    }
+}
+
+
+---
+
+Program 2: Find Largest Number
+
+Pseudo Code:
+
+DECLARE a, b, c, largest AS INTEGER
+READ a, b, c
+largest = a
+IF b > largest THEN largest = b
+IF c > largest THEN largest = c
+PRINT "Largest = ", largest
+
+Java Code:
+
+import java.util.Scanner;
+public class Largest {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        int c = sc.nextInt();
+        int largest = a;
+        if(b > largest) largest = b;
+        if(c > largest) largest = c;
+        System.out.println("Largest = " + largest);
+    }
+}
+
+
+---
+
+Program 3: Check Even or Odd
+
+Pseudo Code:
+
+DECLARE number AS INTEGER
+READ number
+IF number MOD 2 = 0 THEN
+    PRINT "Even"
+ELSE
+    PRINT "Odd"
+
+Java Code:
+
+import java.util.Scanner;
+public class EvenOdd {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int number = sc.nextInt();
+        if(number % 2 == 0)
+            System.out.println("Even");
+        else
+            System.out.println("Odd");
+    }
+}
+
+
+---
+
+Program 4: Factorial of a Number
+
+Pseudo Code:
+
+DECLARE n, factorial, i AS INTEGER
+READ n
+factorial = 1
+FOR i = 1 TO n
+    factorial = factorial * i
+END FOR
+PRINT "Factorial = ", factorial
+
+Java Code:
+
+import java.util.Scanner;
+public class Factorial {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int factorial = 1;
+        for(int i = 1; i <= n; i++)
+            factorial *= i;
+        System.out.println("Factorial = " + factorial);
+    }
+}
+
+
+---
+
+Program 5: Fibonacci Series
+
+Pseudo Code:
+
+DECLARE n, a, b, c, i AS INTEGER
+READ n
+a = 0
+b = 1
+PRINT a, b
+FOR i = 3 TO n
+    c = a + b
+    PRINT c
+    a = b
+    b = c
+END FOR
+
+Java Code:
+
+import java.util.Scanner;
+public class Fibonacci {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int a = 0, b = 1;
+        System.out.print(a + " " + b + " ");
+        for(int i = 3; i <= n; i++) {
+            int c = a + b;
+            System.out.print(c + " ");
+            a = b;
+            b = c;
+        }
+    }
+}
+
+
+---
+
+Program 6: Reverse a Number
+
+Pseudo Code:
+
+DECLARE number, reversed, digit AS INTEGER
+READ number
+reversed = 0
+WHILE number > 0
+    digit = number MOD 10
+    reversed = reversed * 10 + digit
+    number = number / 10
+END WHILE
+PRINT "Reversed = ", reversed
+
+Java Code:
+
+import java.util.Scanner;
+public class ReverseNumber {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int number = sc.nextInt();
+        int reversed = 0;
+        while(number > 0) {
+            int digit = number % 10;
+            reversed = reversed * 10 + digit;
+            number /= 10;
+        }
+        System.out.println("Reversed = " + reversed);
+    }
+}
+
+
+---
+
+Program 7: Check Prime Number
+
+Pseudo Code:
+
+DECLARE n, i AS INTEGER
+DECLARE isPrime AS BOOLEAN
+READ n
+isPrime = TRUE
+FOR i = 2 TO n-1
+    IF n MOD i = 0 THEN
+        isPrime = FALSE
+        EXIT FOR
+END FOR
+IF isPrime THEN
+    PRINT "Prime"
+ELSE
+    PRINT "Not Prime"
+
+Java Code:
+
+import java.util.Scanner;
+public class PrimeCheck {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        boolean isPrime = true;
+        for(int i = 2; i <= n-1; i++) {
+            if(n % i == 0) {
+                isPrime = false;
+                break;
+            }
+        }
+        if(isPrime)
+            System.out.println("Prime");
+        else
+            System.out.println("Not Prime");
+    }
+}
+
+
+---
+
+Program 8: Sum of Array Elements
+
+Pseudo Code:
+
+DECLARE n, sum, i AS INTEGER
+DECLARE array[100] AS INTEGER
+READ n
+FOR i = 0 TO n-1
+    READ array[i]
+END FOR
+sum = 0
+FOR i = 0 TO n-1
+    sum = sum + array[i]
+END FOR
+PRINT "Sum = ", sum
+
+Java Code:
+
+import java.util.Scanner;
+public class ArraySum {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int[] array = new int[n];
+        for(int i = 0; i < n; i++)
+            array[i] = sc.nextInt();
+        int sum = 0;
+        for(int i = 0; i < n; i++)
+            sum += array[i];
+        System.out.println("Sum = " + sum);
+    }
+}
+
+
+---
+
+Program 9: Find Minimum in Array
+
+Pseudo Code:
+
+DECLARE n, min, i AS INTEGER
+DECLARE array[100] AS INTEGER
+READ n
+FOR i = 0 TO n-1
+    READ array[i]
+END FOR
+min = array[0]
+FOR i = 1 TO n-1
+    IF array[i] < min THEN min = array[i]
+END FOR
+PRINT "Minimum = ", min
+
+Java Code:
+
+import java.util.Scanner;
+public class ArrayMin {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int[] array = new int[n];
+        for(int i = 0; i < n; i++)
+            array[i] = sc.nextInt();
+        int min = array[0];
+        for(int i = 1; i < n; i++)
+            if(array[i] < min) min = array[i];
+        System.out.println("Minimum = " + min);
+    }
+}
+
+
+---
+
+Program 10: Count Digits of a Number
+
+Pseudo Code:
+
+DECLARE number, count AS INTEGER
+READ number
+count = 0
+WHILE number > 0
+    number = number / 10
+    count = count + 1
+END WHILE
+PRINT "Digits = ", count
+
+Java Code:
+
+import java.util.Scanner;
+public class CountDigits {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int number = sc.nextInt();
+        int count = 0;
+        while(number > 0) {
+            number /= 10;
+            count++;
+        }
+        System.out.println("Digits = " + count);
+    }
+}
+
+
+---
+
+Program 11: Swap Two Numbers
+
+Pseudo Code:
+
+DECLARE a, b, temp AS INTEGER
+READ a, b
+temp = a
+a = b
+b = temp
+PRINT "After Swap: a = ", a, " b = ", b
+
+Java Code:
+
+import java.util.Scanner;
+public class Swap {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        int temp = a;
+        a = b;
+        b = temp;
+        System.out.println("After Swap: a = " + a + " b = " + b);
+    }
+}
+
+
+---
+
+Program 12: Sum of Even Numbers up to N
+
+Pseudo Code:
+
+DECLARE n, sum, i AS INTEGER
+READ n
+sum = 0
+FOR i = 2 TO n STEP 2
+    sum = sum + i
+END FOR
+PRINT "Sum of even numbers = ", sum
+
+Java Code:
+
+import java.util.Scanner;
+public class SumEven {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int sum = 0;
+        for(int i = 2; i <= n; i += 2)
+            sum += i;
+        System.out.println("Sum of even numbers = " + sum);
+    }
+}
+
+
+---
+
+Program 13: Sum of Odd Numbers up to N
+
+Pseudo Code:
+
+DECLARE n, sum, i AS INTEGER
+READ n
+sum = 0
+FOR i = 1 TO n STEP 2
+    sum = sum + i
+END FOR
+PRINT "Sum of odd numbers = ", sum
+
+Java Code:
+
+import java.util.Scanner;
+public class SumOdd {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int sum = 0;
+        for(int i = 1; i <= n; i += 2)
+            sum += i;
+        System.out.println("Sum of odd numbers = " + sum);
+    }
+}
+
+
+---
+
+Program 14: Check Armstrong Number
+
+Pseudo Code:
+
+DECLARE number, original, sum, digit AS INTEGER
+READ number
+original = number
+sum = 0
+WHILE number > 0
+    digit = number MOD 10
+    sum = sum + digit^3
+    number = number / 10
+END WHILE
+IF sum = original THEN
+    PRINT "Armstrong Number"
+ELSE
+    PRINT "Not Armstrong"
+
+Java Code:
+
+import java.util.Scanner;
+public class Armstrong {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int number = sc.nextInt();
+        int original = number;
+        int sum = 0;
+        while(number > 0) {
+            int digit = number % 10;
+            sum += digit * digit * digit;
+            number /= 10;
+        }
+        if(sum == original)
+            System.out.println("Armstrong Number");
+        else
+            System.out.println("Not Armstrong");
+    }
+}
+
+
+---
+
+Program 15: Reverse a String
+
+Pseudo Code:
+
+DECLARE str, reversed AS STRING
+READ str
+reversed = ""
+FOR i = LENGTH(str)-1 TO 0 STEP -1
+    reversed = reversed + str[i]
+END FOR
+PRINT reversed
+
+Java Code:
+
+import java.util.Scanner;
+public class ReverseString {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String str = sc.nextLine();
+        String reversed = "";
+        for(int i = str.length()-1; i >= 0; i--)
+            reversed += str.charAt(i);
+        System.out.println(reversed);
+    }
+}
+
+
+---
+
+Program 16: Count Vowels in String
+
+Pseudo Code:
+
+DECLARE str AS STRING
+DECLARE count AS INTEGER
+READ str
+count = 0
+FOR i = 0 TO LENGTH(str)-1
+    IF str[i] IN ('a','e','i','o','u','A','E','I','O','U') THEN
+        count = count + 1
+PRINT count
+
+Java Code:
+
+import java.util.Scanner;
+public class CountVowels {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String str = sc.nextLine();
+        int count = 0;
+        for(int i = 0; i < str.length(); i++) {
+            char ch = str.charAt(i);
+            if("aeiouAEIOU".indexOf(ch) != -1) count++;
+        }
+        System.out.println(count);
+    }
+}
+
+
+---
+
+Program 17: Simple Calculator
+
+Pseudo Code:
+
+DECLARE a, b AS INTEGER
+DECLARE op AS CHARACTER
+READ a, b, op
+IF op = '+' THEN PRINT a + b
+ELSE IF op = '-' THEN PRINT a - b
+ELSE IF op = '*' THEN PRINT a * b
+ELSE IF op = '/' THEN PRINT a / b
+ELSE PRINT "Invalid Operator"
+
+Java Code:
+
+import java.util.Scanner;
+public class Calculator {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        char op = sc.next().charAt(0);
+        switch(op) {
+            case '+': System.out.println(a + b); break;
+            case '-': System.out.println(a - b); break;
+            case '*': System.out.println(a * b); break;
+            case '/': System.out.println(a / b); break;
+            default: System.out.println("Invalid Operator");
+        }
+    }
+}
+
+
+---
+
+Program 18: Find Largest in Array
+
+Pseudo Code:
+
+DECLARE n, i, largest AS INTEGER
+DECLARE array[100] AS INTEGER
+READ n
+FOR i = 0 TO n-1
+    READ array[i]
+largest = array[0]
+FOR i = 1 TO n-1
+    IF array[i] > largest THEN largest = array[i]
+PRINT largest
+
+Java Code:
+
+import java.util.Scanner;
+public class ArrayLargest {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int[] array = new int[n];
+        for(int i = 0; i < n; i++) array[i] = sc.nextInt();
+        int largest = array[0];
+        for(int i = 1; i < n; i++)
+            if(array[i] > largest) largest = array[i];
+        System.out.println(largest);
+    }
+}
+
+
+---
